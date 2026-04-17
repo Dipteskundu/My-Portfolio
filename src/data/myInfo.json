@@ -1,0 +1,136 @@
+{
+  "id": "coding-bundle",
+  "subtitle": "Full Stack Developer with hands-on experience building scalable React.js web applications using component-based architecture, RESTful API integration, and state management. Proficient in JavaScript (ES6+), TypeScript, React.js, Next.js, and TanStack Query—focused on clean, maintainable, and testable code.",
+  "badge": "Full Stack Developer | React.js Specialist | MERN Stack",
+  "gradient": "from-green-400 via-cyan-400 to-blue-500",
+  "buttonColor": "from-green-500 to-cyan-500",
+  "image": "/diptes-avatar.png",
+  "experience": [
+    {
+      "title": "Full Stack Developer (Project-Based Experience)",
+      "location": "Dhaka, Bangladesh",
+      "duration": "2025 - Present",
+      "description": [
+        "Built scalable React.js applications with component-based architecture, state management (TanStack Query, Redux, Context API), and clean UI separation.",
+        "Integrated RESTful APIs and authentication flows (Firebase Auth, JWT) with a focus on maintainable, testable code and production-ready delivery."
+      ],
+      "icon": "💻"
+    }
+  ],
+  "education": [
+    {
+      "location": "University of Development Alternative (UODA), Dhaka, Bangladesh",
+      "duration": "2023 - Present",
+      "title": "B.Sc. in Computer Science and Engineering — GPA: 3.63 / 4.00",
+      "description": ["Class Representative (CR)"],
+      "icon": "🎓"
+    },
+    {
+      "location": "Programming Hero",
+      "duration": "2025",
+      "title": "MERN Stack Development (Certification)",
+      "description": ["React.js, Node.js, Express.js, MongoDB, REST APIs, deployment"],
+      "icon": "📜"
+    },
+    {
+      "location": "Excellence Bangladesh",
+      "duration": "Oct 2025 - Present",
+      "title": "Campus Team Secretary (Leadership)",
+      "description": ["Managing operations and events for a leading youth platform"],
+      "icon": "🤝"
+    }
+  ],
+  "techIcons": [
+    {
+      "name": "React",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+      "size": "large",
+      "angle": 0,
+      "tooltipColor": "#61DAFB"
+    },
+    {
+      "name": "Next.js",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
+      "size": "large",
+      "angle": 51,
+      "tooltipColor": "#000000"
+    },
+    {
+      "name": "TypeScript",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+      "size": "large",
+      "angle": 102,
+      "tooltipColor": "#3178C6"
+    },
+    {
+      "name": "TanStack Query",
+      "src": "https://raw.githubusercontent.com/TanStack/query/main/media/emblem-light.svg",
+      "size": "large",
+      "angle": 153,
+      "tooltipColor": "#FF4154"
+    },
+    {
+      "name": "Redux",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg",
+      "size": "large",
+      "angle": 204,
+      "tooltipColor": "#764ABC"
+    },
+    {
+      "name": "Firebase",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg",
+      "size": "large",
+      "angle": 255,
+      "tooltipColor": "#FFCA28"
+    },
+    {
+      "name": "MongoDB",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
+      "size": "large",
+      "angle": 306,
+      "tooltipColor": "#47A248"
+    },
+    {
+      "name": "HTML",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
+      "size": "small",
+      "angle": 0,
+      "tooltipColor": "#E34F26"
+    },
+    {
+      "name": "CSS",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
+      "size": "small",
+      "angle": 60,
+      "tooltipColor": "#1572B6"
+    },
+    {
+      "name": "JavaScript (ES6+)",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+      "size": "small",
+      "angle": 120,
+      "tooltipColor": "#F7DF1E"
+    },
+    {
+      "name": "Node.js",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
+      "size": "small",
+      "angle": 180,
+      "tooltipColor": "#339933"
+    },
+    {
+      "name": "Tailwind CSS",
+      "src": "https://raw.githubusercontent.com/devicons/devicon/v2.16.0/icons/tailwindcss/tailwindcss-original.svg",
+      "size": "small",
+      "angle": 240,
+      "tooltipColor": "#38B2AC"
+    },
+    {
+      "name": "Express.js",
+      "src": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg",
+      "size": "small",
+      "angle": 300,
+      "tooltipColor": "#000000"
+    }
+  ]
+}
