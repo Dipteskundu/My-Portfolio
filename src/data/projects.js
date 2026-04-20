@@ -1,15 +1,15 @@
 export const projects = [
   {
-    slug: "jobmatch-ai",
+    slug: "Skillmatch-ai",
     category: "AI RECRUITMENT PLATFORM",
-    title: "JobMatch AI",
+    title: "SkillMatch AI",
     subtitle: "AI-Powered Recruitment Platform",
     description:
       "Built a full-stack, microservices-integrated ATS platform for Admin, Recruiter, and Candidate workflows with secure role-based access control (RBAC). Developed AI-driven candidate matching and skill-gap detection; integrated Jitsi for real-time interview scheduling using React.js and TanStack Query.",
     tags: ["Next.js", "Node.js", "MongoDB", "Firebase", "Jitsi", "RBAC"],
     image: "/jobmatch-ai.png",
-    liveDemo: "https://job-match-lkqwmdmak-diptesemons-projects.vercel.app",
-    githubRepo: "https://github.com/Dipteskundu/JobMatch-AI",
+    liveDemo: "https://skillmatchai-phi.vercel.app",
+    githubRepo: "https://github.com/Dipteskundu/SkillMatch-AI",
     projectColor: "#22c55e",
     caseStudy: {
       overview:
