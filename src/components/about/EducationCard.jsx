@@ -1,16 +1,17 @@
 import React, { memo } from "react";
 import { useSelector } from "react-redux";
 import { motion } from "framer-motion";
+import { premiumCardReveal } from "../../utils/scrollReveal";
 
 function EducationCard({ item }) {
   const { themeColors } = useSelector((state) => state.themeReducer);
   return (
     <motion.div
       className="flex relative pl-14"
-      initial={{ opacity: 0, y: 14 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+      variants={premiumCardReveal}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.3, margin: "-80px" }}
     >
       <div
         className="absolute left-0 w-10 h-10 rounded-full flex items-center justify-center text-xl z-10"
@@ -77,14 +78,16 @@ function EducationCard({ item }) {
           </span>
 
           {item.description && (
-            <ol
-              className="text-sm mt-2 "
+            <div
+              className="mt-3 space-y-2"
               style={{ color: themeColors.summeryText }}
             >
               {item.description.map((point, i) => (
-                <li key={i}>{point}</li>
-              ))}              
-            </ol>
+                <p key={i} className="text-sm leading-relaxed">
+                  {point}
+                </p>
+              ))}
+            </div>
           )}
         </div>
       </div>

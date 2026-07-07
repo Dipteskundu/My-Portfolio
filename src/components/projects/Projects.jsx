@@ -4,6 +4,11 @@ import { motion } from "framer-motion";
 import { FiArrowUpRight, FiGithub, FiLink } from "react-icons/fi";
 import { projects } from "../../data/projects";
 import { navigateToProject } from "../../helper/router";
+import {
+  premiumCardReveal,
+  premiumItemReveal,
+  premiumSectionStagger,
+} from "../../utils/scrollReveal";
 
 const isValidLink = (url) => typeof url === "string" && url.trim() && url !== "#";
 
@@ -20,14 +25,15 @@ const LatestWorkCard = ({ project, index, themeColors, theme }) => {
       className={`flex flex-col lg:flex-row ${
         isReversed ? "lg:flex-row-reverse" : ""
       } items-center gap-10 lg:gap-14`}
-      initial={{ opacity: 0, y: 24 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+      variants={premiumCardReveal}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.35, margin: "-100px" }}
     >
       {/* Media */}
       <motion.div
         className="w-full lg:w-[58%]"
+        variants={premiumItemReveal}
         whileHover={{ y: -6 }}
         transition={{ type: "spring", stiffness: 260, damping: 18 }}
       >
@@ -83,7 +89,7 @@ const LatestWorkCard = ({ project, index, themeColors, theme }) => {
       </motion.div>
 
       {/* Content */}
-      <div className="w-full lg:w-[42%]">
+      <motion.div className="w-full lg:w-[42%]" variants={premiumItemReveal}>
         <div className="max-w-xl">
           <div
             className="text-xs tracking-[0.2em] font-semibold mb-4"
@@ -186,7 +192,7 @@ const LatestWorkCard = ({ project, index, themeColors, theme }) => {
             </motion.button>
           </div>
         </div>
-      </div>
+      </motion.div>
     </motion.article>
   );
 };
@@ -257,7 +263,13 @@ const ProjectTimeline = () => {
         </motion.div>
 
         {/* Projects */}
-        <div className="space-y-20 sm:space-y-28">
+        <motion.div
+          className="space-y-20 sm:space-y-28"
+          variants={premiumSectionStagger}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+        >
           {projects.map((project, index) => (
             <LatestWorkCard
               key={project.title}
@@ -267,7 +279,7 @@ const ProjectTimeline = () => {
               theme={theme}
             />
           ))}
-        </div>
+        </motion.div>
       </div>
 
       {/*Note for Read... */}

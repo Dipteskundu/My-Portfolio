@@ -36,6 +36,7 @@ const Header = () => {
 
   const navLinks = [
     { name: "About", href: isCaseStudyPage ? "/#about" : "#about" },
+    { name: "Experiences", href: isCaseStudyPage ? "/#experience" : "#experience" },
     { name: "Skills", href: isCaseStudyPage ? "/#skills" : "#skills" },
     { name: "Projects", href: isCaseStudyPage ? "/#projects" : "#projects" },
     { name: "FAQs", href: isCaseStudyPage ? "/#faq" : "#faq" },

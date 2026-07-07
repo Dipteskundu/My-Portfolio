@@ -8,6 +8,7 @@ import HomePage from "./pages/HomePage";
 import ProjectDetails from "./components/projects/ProjectDetails";
 import { getProjectSlugFromLocation } from "./helper/router";
 import { AnimatePresence, motion } from "framer-motion";
+import SmoothScrollProvider from "./components/SmoothScrollProvider";
 
 function App() {
   const [projectSlug, setProjectSlug] = useState(() =>
@@ -22,6 +23,7 @@ function App() {
 
   return (
     <>
+      <SmoothScrollProvider />
       <Header />
       <AnimatePresence mode="wait">
         {projectSlug ? (

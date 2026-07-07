@@ -1,6 +1,10 @@
 import React, { useState } from "react";
 import { useSelector } from "react-redux";
 import { motion, useAnimation, AnimatePresence } from "framer-motion";
+import {
+  premiumCardReveal,
+  premiumItemReveal,
+} from "../../utils/scrollReveal";
 
 function ProjectCard({ project, index, isHovered, setHoveredProject }) {
   const { themeColors } = useSelector((state) => state.themeReducer);
@@ -8,19 +12,6 @@ function ProjectCard({ project, index, isHovered, setHoveredProject }) {
   const [showPopup, setShowPopup] = useState(false);
 
   const isEven = index % 2 === 0;
-
-  const itemVariants = {
-    hidden: { opacity: 0, y: 50 },
-    visible: (i) => ({
-      opacity: 1,
-      y: 0,
-      transition: {
-        delay: i * 0.15,
-        duration: 0.6,
-        ease: [0.22, 1, 0.36, 1],
-      },
-    }),
-  };
 
   const popupVariants = {
     hidden: {
@@ -72,16 +63,15 @@ function ProjectCard({ project, index, isHovered, setHoveredProject }) {
 
   return (
     <>
-      <motion.div
-        className={`flex flex-col sm:flex-row gap-8 items-center relative cursor-pointer`}
-        custom={index}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true, margin: "-100px" }}
-        variants={itemVariants}
-        onMouseEnter={() => handleHover(index)}
-        onMouseLeave={() => setHoveredProject(null)}
-        onClick={handleCardClick}
+    <motion.div
+      className={`flex flex-col sm:flex-row gap-8 items-center relative cursor-pointer`}
+      variants={premiumCardReveal}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.35, margin: "-100px" }}
+      onMouseEnter={() => handleHover(index)}
+      onMouseLeave={() => setHoveredProject(null)}
+      onClick={handleCardClick}
       >
         {/* Horizontal timeline connector */}
         <div
@@ -122,6 +112,7 @@ function ProjectCard({ project, index, isHovered, setHoveredProject }) {
           className={`flex w-full relative justify-center ${
             !isEven ? "sm:order-2 sm:justify-end" : "sm:justify-start"
           }`}
+          variants={premiumItemReveal}
           whileHover={{ scale: 1.02 }}
           animate={controls}
         >
@@ -174,6 +165,7 @@ function ProjectCard({ project, index, isHovered, setHoveredProject }) {
         <motion.div
           className={`w-full ${!isEven ? "sm:order-1" : ""}`}
           style={{ color: themeColors.text }}
+          variants={premiumItemReveal}
           animate={{
             x: isHovered ? (isEven ? 10 : -10) : 0,
           }}

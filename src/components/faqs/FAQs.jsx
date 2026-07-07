@@ -3,6 +3,7 @@ import { useSelector } from "react-redux";
 import { motion, AnimatePresence } from "framer-motion";
 import SectionHeader from "../SectionHeader";
 import faqs from '../../data/faqs.json'
+import { premiumCardReveal } from "../../utils/scrollReveal";
 
 // Utility function to highlight keywords
 const highlightKeywords = (text, keywords, themeColors) => {
@@ -182,10 +183,10 @@ const FAQItem = ({ faq, themeColors, index, open, setOpen }) => {
         borderColor: themeColors.border,
         backgroundColor: themeColors.cardBg,
       }}
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.4 }}
+      variants={premiumCardReveal}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.3, margin: "-80px" }}
     >
       <button
         className="flex w-full justify-between items-center px-6 py-5 text-left group cursor-pointer"

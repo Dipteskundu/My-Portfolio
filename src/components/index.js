@@ -1,6 +1,7 @@
 import { memo } from 'react';
 import AboutSection from "./about/About";
 import ContactSection from "./contact/Contact";
+import ExperiencesSection from "./experiences/Experiences";
 import FAQSection from "./faqs/FAQs";
 import Footer from "./headerFooter/Footer";
 import Header from "./headerFooter/Header";
@@ -13,6 +14,7 @@ import FloatSocialIcons from "./StickySocials";
 const MemoizedHeader = memo(Header);
 const MemoizedHeroSection = memo(HeroSection);
 const MemoizedAboutSection = memo(AboutSection);
+const MemoizedExperiencesSection = memo(ExperiencesSection);
 const MemoizedSkillsSection = memo(SkillsSection);
 const MemoizedWorkSection = memo(WorkSection);
 const MemoizedFAQSection = memo(FAQSection);
@@ -24,6 +26,7 @@ export {
   MemoizedHeader as Header,
   MemoizedHeroSection as HeroSection,
   MemoizedAboutSection as AboutSection,
+  MemoizedExperiencesSection as ExperiencesSection,
   MemoizedSkillsSection as SkillsSection,
   MemoizedWorkSection as WorkSection,
   MemoizedFAQSection as FAQSection,

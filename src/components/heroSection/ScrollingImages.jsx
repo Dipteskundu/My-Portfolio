@@ -204,13 +204,13 @@ function ScrollingImages() {
           )}
 
           {/* image wraper */}
-          <div className="w-full h-full relative">
+          <div className="w-full h-full relative overflow-hidden rounded-full">
             <img
               alt="Diptes Kundu - Frontend Developer"
               src={slide.image}
-              className="absolute top-[58%] left-1/2 transform -translate-x-1/2 -translate-y-1/2"
+              className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"
               style={{
-                height: `${containerSize * 1.1}px`,
+                height: `${containerSize}px`,
                 width: "auto",
                 maxWidth: "none",
               }}

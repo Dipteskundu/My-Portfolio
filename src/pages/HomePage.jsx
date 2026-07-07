@@ -2,6 +2,7 @@ import React from "react";
 import {
   HeroSection,
   AboutSection,
+  ExperiencesSection,
   SkillsSection,
   WorkSection,
   FAQSection,
@@ -13,6 +14,7 @@ function HomePage() {
     <>
       <HeroSection />
       <AboutSection />
+      <ExperiencesSection />
       <SkillsSection />
       <WorkSection />
       <FAQSection />

@@ -2,6 +2,11 @@ import React, { useState } from "react";
 import { useSelector } from "react-redux";
 import { motion, AnimatePresence } from "framer-motion";
 import SectionHeader from "../SectionHeader";
+import {
+  premiumCardReveal,
+  premiumItemReveal,
+  premiumSectionStagger,
+} from "../../utils/scrollReveal";
 
 const SkillsSection = () => {
   const { themeColors, theme } = useSelector((state) => state.themeReducer);
@@ -195,8 +200,14 @@ const SkillsSection = () => {
           subtitle={"Technologies that power my frontend development toolkit"}
         />
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {Object.entries(techCategories).map(([key, category], i) => (
+        <motion.div
+          className="grid grid-cols-1 md:grid-cols-2 gap-8"
+          variants={premiumSectionStagger}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.2 }}
+        >
+          {Object.entries(techCategories).map(([key, category]) => (
             <motion.div
               key={key}
               className="p-8 rounded-3xl relative overflow-hidden"
@@ -208,9 +219,7 @@ const SkillsSection = () => {
                   theme === "dark" ? "rgba(0, 0, 0, 0.3)" : "rgba(0, 0, 0, 0.1)"
                 }`,
               }}
-              initial={{ opacity: 0, y: 40 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: i * 0.2 + 0.3 }}
+              variants={premiumCardReveal}
               whileHover={{ y: -5 }}
             >
               <div className="mb-6">
@@ -239,6 +248,7 @@ const SkillsSection = () => {
                         backgroundColor: `${themeColors.cardBg}66`,
                         borderColor: `${themeColors.border}80`,
                       }}
+                      variants={premiumItemReveal}
                       whileHover={{ y: -4 }}
                       transition={{ type: "spring", stiffness: 300, damping: 22 }}
                     >
@@ -278,6 +288,7 @@ const SkillsSection = () => {
                       className="relative group flex flex-col items-center"
                       onMouseEnter={() => setHoveredTech(tech.name)}
                       onMouseLeave={() => setHoveredTech(null)}
+                      variants={premiumItemReveal}
                     >
                       <motion.div
                         className="w-16 h-16 flex items-center justify-center rounded-xl relative"
@@ -348,7 +359,7 @@ const SkillsSection = () => {
               )}
             </motion.div>
           ))}
-        </div>
+        </motion.div>
       </div>
 
       <div className="absolute inset-0 overflow-hidden pointer-events-none -z-10">

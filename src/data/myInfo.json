@@ -4,8 +4,19 @@
   "badge": "Full Stack Developer | React.js Specialist | MERN Stack",
   "gradient": "from-green-400 via-cyan-400 to-blue-500",
   "buttonColor": "from-green-500 to-cyan-500",
-  "image": "/diptes-avatar.png",
+  "image": "https://i.ibb.co.com/Z6y61f5M/profile.png",
   "experience": [
+    {
+      "title": "Web Designer Intern — Gain Solutions",
+      "location": "Mirpur 12, Dhaka",
+      "duration": "Feb 2026 – May 2026 (4 months)",
+      "description": [
+        "Fixed critical bugs and broken/responsive layouts across live pages, improving UI stability and cross-browser reliability.",
+        "Built dynamic, API-driven pages using reusable components, cutting duplicate code and speeding up delivery.",
+        "Owned assigned tasks end-to-end as an intern, meeting deadlines and quickly applying senior feedback."
+      ],
+      "icon": "🌐"
+    },
     {
       "title": "Full Stack Developer (Project-Based Experience)",
       "location": "Dhaka, Bangladesh",
@@ -22,21 +33,33 @@
       "location": "University of Development Alternative (UODA), Dhaka, Bangladesh",
       "duration": "2023 - Present",
       "title": "B.Sc. in Computer Science and Engineering — GPA: 3.63 / 4.00",
-      "description": ["Class Representative (CR)"],
+      "description": [
+        "Class Representative (CR) — Bridging communication between students and faculty",
+        "Relevant coursework: Data Structures, Algorithms, OOP, Database Systems, Computer Networks",
+        "Active participant in coding competitions and tech seminars"
+      ],
       "icon": "🎓"
     },
     {
       "location": "Programming Hero",
       "duration": "2025",
       "title": "MERN Stack Development (Certification)",
-      "description": ["React.js, Node.js, Express.js, MongoDB, REST APIs, deployment"],
+      "description": [
+        "Mastered React.js, Node.js, Express.js, and MongoDB for full-stack development",
+        "Built 5+ real-world projects including e-commerce and REST API applications",
+        "Learned authentication (JWT, Firebase), deployment (Vercel, Netlify), and version control (Git)"
+      ],
       "icon": "📜"
     },
     {
       "location": "Excellence Bangladesh",
       "duration": "Oct 2025 - Present",
       "title": "Campus Team Secretary (Leadership)",
-      "description": ["Managing operations and events for a leading youth platform"],
+      "description": [
+        "Managing operations, events, and team coordination for a leading youth platform",
+        "Organizing workshops, seminars, and networking events for 200+ students",
+        "Developing leadership, communication, and project management skills"
+      ],
       "icon": "🤝"
     }
   ],
